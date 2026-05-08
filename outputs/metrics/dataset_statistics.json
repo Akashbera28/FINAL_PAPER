@@ -1,0 +1,15 @@
+{
+  "rows": 49547,
+  "classes": {
+    "Depression": 15080,
+    "Anxiety": 3593,
+    "Stress": 2288,
+    "Bipolar": 2501,
+    "Suicidal": 10633,
+    "Normal": 15452
+  },
+  "mean_text_length": 45.68028336730781,
+  "median_text_length": 25.0,
+  "vocabulary_size_estimate": 5000,
+  "plots_dir": "D:\\PAPER\\Mental_Health_XAI_Project\\outputs\\plots"
+}

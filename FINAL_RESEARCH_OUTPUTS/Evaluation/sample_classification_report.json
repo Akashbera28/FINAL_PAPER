@@ -1,0 +1,10 @@
+{
+  "note": "Sample placeholder. Run `python main.py evaluate` after training to generate real metrics.",
+  "accuracy": 0.0,
+  "weighted avg": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0
+  }
+}
+

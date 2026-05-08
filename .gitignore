@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# Large models
+models/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Dataset
+dataset/
+
+# Temporary folders
+tmp_trainer/
+logs/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

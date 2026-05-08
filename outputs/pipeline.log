@@ -1,0 +1,13 @@
+2026-05-08 12:03:07,933 | INFO | mental_health_xai | Saved cleaned dataset to D:\PAPER\Mental_Health_XAI_Project\dataset\cleaned_mental_health.csv with 49547 rows
+2026-05-08 12:03:23,630 | WARNING | mental_health_xai | Skipping word cloud generation: No module named 'wordcloud'
+2026-05-08 12:03:25,957 | INFO | mental_health_xai | Saved EDA plots to D:\PAPER\Mental_Health_XAI_Project\outputs\plots
+2026-05-08 12:03:44,392 | WARNING | mental_health_xai | Using fallback word cloud because wordcloud is unavailable: No module named 'wordcloud'
+2026-05-08 12:03:47,051 | INFO | mental_health_xai | Saved EDA plots to D:\PAPER\Mental_Health_XAI_Project\outputs\plots
+2026-05-08 14:49:23,979 | INFO | mental_health_xai | Starting training with model=bert-base-uncased
+2026-05-08 14:55:34,297 | INFO | mental_health_xai | Saved trained model to /content/drive/MyDrive/Mental_Health_XAI_Project/models/best_model
+2026-05-08 14:58:33,380 | INFO | mental_health_xai | Saved evaluation metrics and confusion matrix
+2026-05-08 15:03:28,414 | INFO | mental_health_xai | Starting training with model=bert-base-uncased
+2026-05-08 15:22:04,573 | INFO | mental_health_xai | Saved trained model to /content/drive/MyDrive/Mental_Health_XAI_Project/models/best_model
+2026-05-08 16:32:04,198 | INFO | mental_health_xai | Saved evaluation metrics and confusion matrix
+2026-05-08 16:34:12,774 | INFO | mental_health_xai | Saved LIME explanation to /content/drive/MyDrive/Mental_Health_XAI_Project/outputs/lime/lime_explanation.html and /content/drive/MyDrive/Mental_Health_XAI_Project/outputs/lime/lime_explanation.png
+2026-05-08 16:34:17,158 | INFO | mental_health_xai | Saved SHAP explanation to /content/drive/MyDrive/Mental_Health_XAI_Project/outputs/shap/shap_explanation.html and /content/drive/MyDrive/Mental_Health_XAI_Project/outputs/shap/shap_explanation.png

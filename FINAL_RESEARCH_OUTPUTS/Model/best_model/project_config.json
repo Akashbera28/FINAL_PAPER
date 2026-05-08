@@ -1,0 +1,28 @@
+{
+  "model_name": "bert-base-uncased",
+  "labels": [
+    "Depression",
+    "Anxiety",
+    "Stress",
+    "Bipolar",
+    "Suicidal",
+    "Normal"
+  ],
+  "label2id": {
+    "Depression": 0,
+    "Anxiety": 1,
+    "Stress": 2,
+    "Bipolar": 3,
+    "Suicidal": 4,
+    "Normal": 5
+  },
+  "id2label": {
+    "0": "Depression",
+    "1": "Anxiety",
+    "2": "Stress",
+    "3": "Bipolar",
+    "4": "Suicidal",
+    "5": "Normal"
+  },
+  "max_length": 128
+}

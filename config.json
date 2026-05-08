@@ -1,0 +1,28 @@
+{
+  "project_name": "Explainable AI-Based Mental Health Detection System Using Transformer Models",
+  "model_name": "bert-base-uncased",
+  "text_column": "clean_text",
+  "label_column": "label_id",
+  "raw_data_path": "dataset/Combined Data.csv",
+  "clean_data_path": "dataset/cleaned_mental_health.csv",
+  "model_dir": "models/best_model",
+  "outputs_dir": "outputs",
+  "max_length": 128,
+  "test_size": 0.15,
+  "validation_size": 0.15,
+  "random_state": 42,
+  "num_train_epochs": 3,
+  "learning_rate": 2e-05,
+  "train_batch_size": 16,
+  "eval_batch_size": 32,
+  "weight_decay": 0.01,
+  "early_stopping_patience": 2,
+  "labels": [
+    "Depression",
+    "Anxiety",
+    "Stress",
+    "Bipolar",
+    "Suicidal",
+    "Normal"
+  ]
+}
